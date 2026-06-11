@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(45, 4, 97);
+    background-image: url(main-hero.png);
+    background-repeat: no-repeat;
+    background-size: 900px;
+    color: rgb(0, 0, 0);
+    padding: 1px;
+}
+
+#titulo{
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+}
+#conteudo{
+    height: 90vh;
+    display: flex;
+    align-items: center;
+}
